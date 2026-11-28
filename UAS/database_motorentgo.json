@@ -1,0 +1,521 @@
+{
+  "nomor_motor": 45,
+  "nomor_sewa": 4,
+  "motor": {
+    "1": {
+      "id": 1,
+      "kategori": "Matic",
+      "merek": "Honda",
+      "tipe": "Vario 125",
+      "plat": "M 1001 MGS",
+      "tarif_jam": 10000,
+      "tarif_hari": 80000,
+      "tarif_minggu": 460000,
+      "status": "Tersedia"
+    },
+    "2": {
+      "id": 2,
+      "kategori": "Matic",
+      "merek": "Honda",
+      "tipe": "Scoopy 125",
+      "plat": "M 1002 TMG",
+      "tarif_jam": 6000,
+      "tarif_hari": 60000,
+      "tarif_minggu": 320000,
+      "status": "Tersedia"
+    },
+    "3": {
+      "id": 3,
+      "kategori": "Matic",
+      "merek": "Yamaha",
+      "tipe": "Aerox 155",
+      "plat": "M 1003 MG",
+      "tarif_jam": 15000,
+      "tarif_hari": 100000,
+      "tarif_minggu": 600000,
+      "status": "Tersedia"
+    },
+    "4": {
+      "id": 4,
+      "kategori": "Matic",
+      "merek": "Yamaha",
+      "tipe": "XMAX 250",
+      "plat": "M 1004 MG",
+      "tarif_jam": 14000,
+      "tarif_hari": 85000,
+      "tarif_minggu": 500000,
+      "status": "Tersedia"
+    },
+    "5": {
+      "id": 5,
+      "kategori": "Matic",
+      "merek": "Suzuki",
+      "tipe": "Access 125",
+      "plat": "M 1005 MG",
+      "tarif_jam": 16000,
+      "tarif_hari": 110000,
+      "tarif_minggu": 670000,
+      "status": "Tersedia"
+    },
+    "6": {
+      "id": 6,
+      "kategori": "Matic",
+      "merek": "Suzuki",
+      "tipe": "NEX II 125",
+      "plat": "M 1006 MG",
+      "tarif_jam": 10000,
+      "tarif_hari": 80000,
+      "tarif_minggu": 450000,
+      "status": "Tersedia"
+    },
+    "7": {
+      "id": 7,
+      "kategori": "Manual",
+      "merek": "Honda",
+      "tipe": "Supra X 125 FI",
+      "plat": "M 1007 MG",
+      "tarif_jam": 5000,
+      "tarif_hari": 50000,
+      "tarif_minggu": 250000,
+      "status": "Tersedia"
+    },
+    "8": {
+      "id": 8,
+      "kategori": "Manual",
+      "merek": "Honda",
+      "tipe": "Sonic 150R",
+      "plat": "M 1008 MG",
+      "tarif_jam": 7000,
+      "tarif_hari": 60000,
+      "tarif_minggu": 330000,
+      "status": "Tersedia"
+    },
+    "9": {
+      "id": 9,
+      "kategori": "Manual",
+      "merek": "Yamaha",
+      "tipe": "MX King 150",
+      "plat": "M 1009 MG",
+      "tarif_jam": 10000,
+      "tarif_hari": 90000,
+      "tarif_minggu": 530000,
+      "status": "Tersedia"
+    },
+    "10": {
+      "id": 10,
+      "kategori": "Manual",
+      "merek": "Yamaha",
+      "tipe": "Jupiter Z1",
+      "plat": "M 1010 MG",
+      "tarif_jam": 9000,
+      "tarif_hari": 70000,
+      "tarif_minggu": 350000,
+      "status": "Tersedia"
+    },
+    "11": {
+      "id": 11,
+      "kategori": "Manual",
+      "merek": "Suzuki",
+      "tipe": "GSX-S150",
+      "plat": "M 1011 MG",
+      "tarif_jam": 13000,
+      "tarif_hari": 110000,
+      "tarif_minggu": 700000,
+      "status": "Tersedia"
+    },
+    "12": {
+      "id": 12,
+      "kategori": "Manual",
+      "merek": "Suzuki",
+      "tipe": "V-Strom 250 SX",
+      "plat": "M 1012 MG",
+      "tarif_jam": 15000,
+      "tarif_hari": 120000,
+      "tarif_minggu": 770000,
+      "status": "Tersedia"
+    },
+    "13": {
+      "id": 13,
+      "kategori": "Kopling",
+      "merek": "Honda",
+      "tipe": "CBR150R",
+      "plat": "M 1013 MG",
+      "tarif_jam": 20000,
+      "tarif_hari": 150000,
+      "tarif_minggu": 900000,
+      "status": "Tersedia"
+    },
+    "14": {
+      "id": 14,
+      "kategori": "Kopling",
+      "merek": "Honda",
+      "tipe": "CBR250RR",
+      "plat": "M 1014 MG",
+      "tarif_jam": 22000,
+      "tarif_hari": 170000,
+      "tarif_minggu": 950000,
+      "status": "Tersedia"
+    },
+    "15": {
+      "id": 15,
+      "kategori": "Kopling",
+      "merek": "Yamaha",
+      "tipe": "WR 155R",
+      "plat": "M 1015 MG",
+      "tarif_jam": 20000,
+      "tarif_hari": 155000,
+      "tarif_minggu": 960000,
+      "status": "Tersedia"
+    },
+    "16": {
+      "id": 16,
+      "kategori": "Kopling",
+      "merek": "Yamaha",
+      "tipe": "Vixion R",
+      "plat": "M 1016 MG",
+      "tarif_jam": 23000,
+      "tarif_hari": 180000,
+      "tarif_minggu": 1000000,
+      "status": "Tersedia"
+    },
+    "17": {
+      "id": 17,
+      "kategori": "Kopling",
+      "merek": "Suzuki",
+      "tipe": "GSX-R150",
+      "plat": "M 1017 MG",
+      "tarif_jam": 25000,
+      "tarif_hari": 200000,
+      "tarif_minggu": 1100000,
+      "status": "Disewa"
+    },
+    "18": {
+      "id": 18,
+      "kategori": "Kopling",
+      "merek": "Suzuki",
+      "tipe": "Satria FU-150",
+      "plat": "M 1018 MG",
+      "tarif_jam": 24000,
+      "tarif_hari": 220000,
+      "tarif_minggu": 1200000,
+      "status": "Tersedia"
+    },
+    "19": {
+      "id": 19,
+      "kategori": "Matic",
+      "merek": "Honda",
+      "tipe": "Vario 125",
+      "plat": "M 1019 MG",
+      "tarif_jam": 10000,
+      "tarif_hari": 80000,
+      "tarif_minggu": 460000,
+      "status": "Tersedia"
+    },
+    "20": {
+      "id": 20,
+      "kategori": "Matic",
+      "merek": "Honda",
+      "tipe": "Vario 125",
+      "plat": "M 1020 MG",
+      "tarif_jam": 10000,
+      "tarif_hari": 80000,
+      "tarif_minggu": 460000,
+      "status": "Tersedia"
+    },
+    "21": {
+      "id": 21,
+      "kategori": "Matic",
+      "merek": "Honda",
+      "tipe": "Scoopy 125",
+      "plat": "M 1021 MG",
+      "tarif_jam": 6000,
+      "tarif_hari": 60000,
+      "tarif_minggu": 320000,
+      "status": "Tersedia"
+    },
+    "22": {
+      "id": 22,
+      "kategori": "Matic",
+      "merek": "Yamaha",
+      "tipe": "Aerox 155",
+      "plat": "M 1022 MG",
+      "tarif_jam": 15000,
+      "tarif_hari": 100000,
+      "tarif_minggu": 600000,
+      "status": "Tersedia"
+    },
+    "23": {
+      "id": 23,
+      "kategori": "Matic",
+      "merek": "Yamaha",
+      "tipe": "Aerox 155",
+      "plat": "M 1023 MG",
+      "tarif_jam": 15000,
+      "tarif_hari": 100000,
+      "tarif_minggu": 600000,
+      "status": "Tersedia"
+    },
+    "24": {
+      "id": 24,
+      "kategori": "Matic",
+      "merek": "Yamaha",
+      "tipe": "XMAX 250",
+      "plat": "M 1024 MG",
+      "tarif_jam": 14000,
+      "tarif_hari": 85000,
+      "tarif_minggu": 500000,
+      "status": "Tersedia"
+    },
+    "25": {
+      "id": 25,
+      "kategori": "Matic",
+      "merek": "Suzuki",
+      "tipe": "Access 125",
+      "plat": "M 1025 MG",
+      "tarif_jam": 16000,
+      "tarif_hari": 110000,
+      "tarif_minggu": 670000,
+      "status": "Tersedia"
+    },
+    "26": {
+      "id": 26,
+      "kategori": "Matic",
+      "merek": "Suzuki",
+      "tipe": "Access 125",
+      "plat": "M 1026 MG",
+      "tarif_jam": 16000,
+      "tarif_hari": 110000,
+      "tarif_minggu": 670000,
+      "status": "Tersedia"
+    },
+    "27": {
+      "id": 27,
+      "kategori": "Matic",
+      "merek": "Suzuki",
+      "tipe": "NEX II 125",
+      "plat": "M 1027 MG",
+      "tarif_jam": 10000,
+      "tarif_hari": 80000,
+      "tarif_minggu": 450000,
+      "status": "Tersedia"
+    },
+    "28": {
+      "id": 28,
+      "kategori": "Manual",
+      "merek": "Honda",
+      "tipe": "Supra X 125 FI",
+      "plat": "M 1028 MG",
+      "tarif_jam": 5000,
+      "tarif_hari": 50000,
+      "tarif_minggu": 250000,
+      "status": "Tersedia"
+    },
+    "29": {
+      "id": 29,
+      "kategori": "Manual",
+      "merek": "Honda",
+      "tipe": "Supra X 125 FI",
+      "plat": "M 1029 MG",
+      "tarif_jam": 5000,
+      "tarif_hari": 50000,
+      "tarif_minggu": 250000,
+      "status": "Tersedia"
+    },
+    "30": {
+      "id": 30,
+      "kategori": "Manual",
+      "merek": "Honda",
+      "tipe": "Sonic 150R",
+      "plat": "M 1030 MG",
+      "tarif_jam": 7000,
+      "tarif_hari": 60000,
+      "tarif_minggu": 330000,
+      "status": "Tersedia"
+    },
+    "31": {
+      "id": 31,
+      "kategori": "Manual",
+      "merek": "Yamaha",
+      "tipe": "MX King 150",
+      "plat": "M 1031 MG",
+      "tarif_jam": 10000,
+      "tarif_hari": 90000,
+      "tarif_minggu": 530000,
+      "status": "Tersedia"
+    },
+    "32": {
+      "id": 32,
+      "kategori": "Manual",
+      "merek": "Yamaha",
+      "tipe": "MX King 150",
+      "plat": "M 1032 MG",
+      "tarif_jam": 10000,
+      "tarif_hari": 90000,
+      "tarif_minggu": 530000,
+      "status": "Tersedia"
+    },
+    "33": {
+      "id": 33,
+      "kategori": "Manual",
+      "merek": "Yamaha",
+      "tipe": "Jupiter Z1",
+      "plat": "M 1033 MG",
+      "tarif_jam": 9000,
+      "tarif_hari": 70000,
+      "tarif_minggu": 350000,
+      "status": "Tersedia"
+    },
+    "34": {
+      "id": 34,
+      "kategori": "Manual",
+      "merek": "Suzuki",
+      "tipe": "GSX-S150",
+      "plat": "M 1034 MG",
+      "tarif_jam": 13000,
+      "tarif_hari": 110000,
+      "tarif_minggu": 700000,
+      "status": "Tersedia"
+    },
+    "35": {
+      "id": 35,
+      "kategori": "Manual",
+      "merek": "Suzuki",
+      "tipe": "GSX-S150",
+      "plat": "M 1035 MG",
+      "tarif_jam": 13000,
+      "tarif_hari": 110000,
+      "tarif_minggu": 700000,
+      "status": "Tersedia"
+    },
+    "36": {
+      "id": 36,
+      "kategori": "Manual",
+      "merek": "Suzuki",
+      "tipe": "V-Strom 250 SX",
+      "plat": "M 1036 MG",
+      "tarif_jam": 15000,
+      "tarif_hari": 120000,
+      "tarif_minggu": 770000,
+      "status": "Tersedia"
+    },
+    "37": {
+      "id": 37,
+      "kategori": "Kopling",
+      "merek": "Honda",
+      "tipe": "CBR150R",
+      "plat": "M 1037 MG",
+      "tarif_jam": 20000,
+      "tarif_hari": 150000,
+      "tarif_minggu": 900000,
+      "status": "Disewa"
+    },
+    "38": {
+      "id": 38,
+      "kategori": "Kopling",
+      "merek": "Honda",
+      "tipe": "CBR150R",
+      "plat": "M 1038 MG",
+      "tarif_jam": 20000,
+      "tarif_hari": 150000,
+      "tarif_minggu": 900000,
+      "status": "Tersedia"
+    },
+    "39": {
+      "id": 39,
+      "kategori": "Kopling",
+      "merek": "Honda",
+      "tipe": "CBR250RR",
+      "plat": "M 1039 MG",
+      "tarif_jam": 22000,
+      "tarif_hari": 170000,
+      "tarif_minggu": 950000,
+      "status": "Tersedia"
+    },
+    "40": {
+      "id": 40,
+      "kategori": "Kopling",
+      "merek": "Yamaha",
+      "tipe": "WR 155R",
+      "plat": "M 1040 MG",
+      "tarif_jam": 20000,
+      "tarif_hari": 155000,
+      "tarif_minggu": 960000,
+      "status": "Tersedia"
+    },
+    "41": {
+      "id": 41,
+      "kategori": "Kopling",
+      "merek": "Yamaha",
+      "tipe": "WR 155R",
+      "plat": "M 1041 MG",
+      "tarif_jam": 20000,
+      "tarif_hari": 155000,
+      "tarif_minggu": 960000,
+      "status": "Tersedia"
+    },
+    "42": {
+      "id": 42,
+      "kategori": "Kopling",
+      "merek": "Yamaha",
+      "tipe": "Vixion R",
+      "plat": "M 1042 MG",
+      "tarif_jam": 23000,
+      "tarif_hari": 180000,
+      "tarif_minggu": 1000000,
+      "status": "Tersedia"
+    },
+    "43": {
+      "id": 43,
+      "kategori": "Kopling",
+      "merek": "Suzuki",
+      "tipe": "GSX-R150",
+      "plat": "M 1043 MG",
+      "tarif_jam": 25000,
+      "tarif_hari": 200000,
+      "tarif_minggu": 1100000,
+      "status": "Tersedia"
+    },
+    "44": {
+      "id": 44,
+      "kategori": "Kopling",
+      "merek": "Suzuki",
+      "tipe": "GSX-R150",
+      "plat": "M 1044 MG",
+      "tarif_jam": 25000,
+      "tarif_hari": 200000,
+      "tarif_minggu": 1100000,
+      "status": "Tersedia"
+    },
+    "45": {
+      "id": 45,
+      "kategori": "Kopling",
+      "merek": "Suzuki",
+      "tipe": "Satria FU-150",
+      "plat": "M 1045 MG",
+      "tarif_jam": 24000,
+      "tarif_hari": 220000,
+      "tarif_minggu": 1200000,
+      "status": "Tersedia"
+    }
+  },
+  "sewa": {},
+  "pelanggan": {
+    "1234567890123456": {
+      "nik": "1234567890123456",
+      "nama": "Natalia Gabriella",
+      "hp": "081931200081",
+      "tgl_lahir": "13-12-2007",
+      "alamat": "Jl.reformasi II"
+    },
+    "1310199513101995": {
+      "nik": "1310199513101995",
+      "nama": "Park Jimin",
+      "hp": "082122336169",
+      "tgl_lahir": "13-10-1995",
+      "alamat": "jl.terminal"
+    }
+  },
+  "admin": {
+    "Admin1": "3b612c75a7b5048a435fb6ec81e52ff92d6d795a8b5a9c17070f6a63c97a53b2"
+  }
+}
