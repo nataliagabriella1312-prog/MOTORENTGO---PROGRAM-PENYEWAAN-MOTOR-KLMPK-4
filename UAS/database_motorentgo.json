@@ -1,6 +1,6 @@
 {
   "nomor_motor": 45,
-  "nomor_sewa": 4,
+  "nomor_sewa": 0,
   "motor": {
     "1": {
       "id": 1,
